@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# internal deployment notes — not part of the public submission repo
+DEPLOY_CHECKLIST.md
